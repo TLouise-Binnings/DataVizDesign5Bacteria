@@ -19,6 +19,15 @@ library(patchwork)
 
 ```
 
+```{r}
+#| label: data-input
+#| include: false
+
+
+
+
+```
+
 # Palmer Pengins
 
 This data comes from the [Palmer Penguins R package](https://allisonhorst.github.io/palmerpenguins/)
@@ -37,6 +46,8 @@ Research Questions
 
 This scatterplot shows the most basic form of an interactive visualization using plotly.
 
+
+
 ### Scatterplot
 
 ```{r}
@@ -44,6 +55,8 @@ This scatterplot shows the most basic form of an interactive visualization using
 
 #scatterplot of bill length vs flipper length colored by species
 #this code comes directly from the PalmerPenguins R package documentation https://allisonhorst.github.io/palmerpenguins/articles/examples.html
+
+
 mass_flipper  <- ggplot(data = penguins, 
                        aes(x = flipper_length_mm,
                            y = body_mass_g)) +
